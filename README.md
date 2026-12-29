@@ -4,7 +4,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cpik-lockup-on-dark.svg"><img src="assets/cpik-lockup-on-light.svg" alt="CPIK" width="300"></picture></p>
 
-نسخه‌ی 0.3.0. تغییرات را در [CHANGELOG.md](CHANGELOG.md) ببینید.
+نسخه‌ی 0.3.1. تغییرات را در [CHANGELOG.md](CHANGELOG.md) ببینید.
 
 **برندهای ایرانی، در یک کیت آیکون.**
 
@@ -53,7 +53,7 @@
 <div dir="ltr">
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@cyclone9/cpik@0.3.0/dist/cpik.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@cyclone9/cpik@0.3.1/dist/cpik.min.css">
 ```
 
 </div>
@@ -97,7 +97,7 @@ npm install @cyclone9/cpik
 
 ## آیکون‌ها
 
-نام هر آیکون با دسته‌ی آن شروع می‌شود:
+پیشوند نام هر آیکون معمولاً دسته‌ی آن را مشخص می‌کند. اگر دسته تغییر کند، نام کلاس و کدپوینت قبلی حفظ می‌شوند. برای نمونه، چاپار، دکاپست و ماهکس در «پست و ارسال» قرار دارند و کلاس‌های آن‌ها همچنان با `cpik-transport-` شروع می‌شوند.
 
 | پیشوند | دسته |
 |---|---|

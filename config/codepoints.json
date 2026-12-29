@@ -210,5 +210,19 @@
   "gov-tamin": 57552,
   "telecom-pishgaman": 57553,
   "telecom-sabanet": 57554,
-  "telecom-tci": 57555
+  "telecom-tci": 57555,
+  "car-bahman": 57556,
+  "car-kermanmotor": 57557,
+  "car-parskhodro": 57558,
+  "news-khabaronline": 57559,
+  "news-mehr": 57560,
+  "news-tabnak": 57561,
+  "sport-foolad": 57562,
+  "sport-sepahan": 57563,
+  "sport-zobahan": 57564,
+  "transport-ata": 57565,
+  "transport-fadak": 57566,
+  "transport-maxim": 57567,
+  "transport-qeshmair": 57568,
+  "transport-snapp": 57569
 }

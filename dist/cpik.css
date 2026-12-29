@@ -5,8 +5,8 @@
  */
 @font-face {
     font-family: "cpik";
-    src: url("./cpik.woff2?a64072eac00b16164c1b43c74afa2c5f") format("woff2"),
-url("./cpik.woff?a64072eac00b16164c1b43c74afa2c5f") format("woff");
+    src: url("./cpik.woff2?4119b9dac062c4a557b0a5b865aff0a3") format("woff2"),
+url("./cpik.woff?4119b9dac062c4a557b0a5b865aff0a3") format("woff");
     font-display: block;
 }
 
@@ -871,6 +871,62 @@ url("./cpik.woff?a64072eac00b16164c1b43c74afa2c5f") format("woff");
 
 .cpik-telecom-tci::before {
     content: "\e0d3";
+}
+
+.cpik-car-bahman::before {
+    content: "\e0d4";
+}
+
+.cpik-car-kermanmotor::before {
+    content: "\e0d5";
+}
+
+.cpik-car-parskhodro::before {
+    content: "\e0d6";
+}
+
+.cpik-news-khabaronline::before {
+    content: "\e0d7";
+}
+
+.cpik-news-mehr::before {
+    content: "\e0d8";
+}
+
+.cpik-news-tabnak::before {
+    content: "\e0d9";
+}
+
+.cpik-sport-foolad::before {
+    content: "\e0da";
+}
+
+.cpik-sport-sepahan::before {
+    content: "\e0db";
+}
+
+.cpik-sport-zobahan::before {
+    content: "\e0dc";
+}
+
+.cpik-transport-ata::before {
+    content: "\e0dd";
+}
+
+.cpik-transport-fadak::before {
+    content: "\e0de";
+}
+
+.cpik-transport-maxim::before {
+    content: "\e0df";
+}
+
+.cpik-transport-qeshmair::before {
+    content: "\e0e0";
+}
+
+.cpik-transport-snapp::before {
+    content: "\e0e1";
 }
 
 .cpik-symbol-faravahar::before {

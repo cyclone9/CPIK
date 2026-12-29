@@ -766,6 +766,23 @@
     "description": "بانک توسعه تعاون طرح‌های تولیدی و خدماتی شرکت‌های تعاونی را تأمین مالی می‌کند.",
     "website": "https://btt724.ir/"
   },
+  "car-bahman": {
+    "name": {
+      "fa": "گروه بهمن",
+      "en": "Bahman Group"
+    },
+    "keywords": [
+      "بهمن موتور",
+      "بهمن‌موتور",
+      "خودروسازی",
+      "خودرو",
+      "بهمن دیزل",
+      "bahman motor"
+    ],
+    "added": "0.3.1",
+    "description": "گروه بهمن از طریق شرکت‌های زیرمجموعهٔ خود خودروهای سواری و تجاری تولید می‌کند.",
+    "website": "https://bahman.ir/"
+  },
   "car-irankhodro": {
     "name": {
       "fa": "ایران خودرو",
@@ -787,6 +804,40 @@
     "added": "0.1.10",
     "description": "ایران خودرو سازندهٔ خودروهای سواری تارا، دنا پلاس و سورن پلاس است.",
     "website": "https://www.ikco.ir/"
+  },
+  "car-kermanmotor": {
+    "name": {
+      "fa": "کرمان موتور",
+      "en": "Kerman Motor"
+    },
+    "keywords": [
+      "کرمان‌موتور",
+      "خودرو",
+      "خودروسازی",
+      "کی ام سی",
+      "کی‌ام‌سی",
+      "kmc",
+      "kermanmotor"
+    ],
+    "added": "0.3.1",
+    "description": "کرمان موتور خودروسازی در بم است که خودروهای سواری و پیکاپ با نام KMC تولید می‌کند.",
+    "website": "https://kermanmotor.com/"
+  },
+  "car-parskhodro": {
+    "name": {
+      "fa": "پارس‌خودرو",
+      "en": "Pars Khodro"
+    },
+    "keywords": [
+      "پارس خودرو",
+      "پارسخودرو",
+      "خودروسازی",
+      "اتومبیل",
+      "parskhodro"
+    ],
+    "added": "0.3.1",
+    "description": "پارس‌خودرو از شرکت‌های گروه سایپاست و در تولید و مونتاژ خودروهای سواری فعالیت می‌کند.",
+    "website": "https://www.parskhodro.ir/"
   },
   "car-saipa": {
     "name": {
@@ -2890,6 +2941,59 @@
     "description": "دیجیاتو اخبار فناوری و کسب‌وکارهای اینترنتی را پوشش می‌دهد و محصولات دیجیتال را بررسی می‌کند.",
     "website": "https://digiato.com/"
   },
+  "news-khabaronline": {
+    "name": {
+      "fa": "خبرآنلاین",
+      "en": "KhabarOnline"
+    },
+    "keywords": [
+      "خبر آنلاین",
+      "خبر‌آنلاین",
+      "خبرگزاری",
+      "رسانه",
+      "اخبار",
+      "khabar online",
+      "news"
+    ],
+    "added": "0.3.1",
+    "description": "خبرآنلاین خبر، گزارش و تحلیل دربارهٔ رویدادهای سیاسی، اجتماعی و اقتصادی منتشر می‌کند.",
+    "website": "https://www.khabaronline.ir/"
+  },
+  "news-mehr": {
+    "name": {
+      "fa": "خبرگزاری مهر",
+      "en": "Mehr News Agency"
+    },
+    "keywords": [
+      "خبر",
+      "اخبار",
+      "رسانه",
+      "خبرگزاری",
+      "مهرنیوز",
+      "mehrnews",
+      "news"
+    ],
+    "added": "0.3.1",
+    "description": "خبرگزاری مهر اخبار ایران و جهان را در حوزه‌هایی از جمله سیاست، جامعه، فرهنگ و ورزش پوشش می‌دهد.",
+    "website": "https://www.mehrnews.com/"
+  },
+  "news-tabnak": {
+    "name": {
+      "fa": "تابناک",
+      "en": "Tabnak"
+    },
+    "keywords": [
+      "رسانه",
+      "سایت خبری",
+      "خبر",
+      "اخبار",
+      "تحلیل",
+      "news"
+    ],
+    "added": "0.3.1",
+    "description": "تابناک پایگاهی خبری و تحلیلی است که رویدادهای ایران و جهان را پوشش می‌دهد.",
+    "website": "https://tabnak.ir/"
+  },
   "news-varzesh3": {
     "name": {
       "fa": "ورزش سه",
@@ -3662,6 +3766,25 @@
     "description": "استقلال باشگاهی ورزشی در تهران است که تیم فوتبال آن با پیراهن آبی شناخته می‌شود.",
     "website": "https://fcesteghlal.ir/"
   },
+  "sport-foolad": {
+    "name": {
+      "fa": "فولاد خوزستان",
+      "en": "Foolad FC"
+    },
+    "keywords": [
+      "فولاد اهواز",
+      "فولاد خوزستان",
+      "باشگاه",
+      "تیم ورزشی",
+      "فوتبال",
+      "foolad",
+      "khuzestan",
+      "football"
+    ],
+    "added": "0.3.1",
+    "description": "فولاد خوزستان باشگاهی در اهواز است که در فوتبال بزرگسالان و رده‌های پایه فعالیت می‌کند.",
+    "website": "https://www.fooladfc.ir/"
+  },
   "sport-persepolis": {
     "name": {
       "fa": "پرسپولیس",
@@ -3685,6 +3808,24 @@
     "added": "0.1.8",
     "description": "پرسپولیس باشگاهی ورزشی در تهران است که تیم فوتبال آن به سرخ‌پوشان پایتخت شهرت دارد.",
     "website": "https://fc-perspolis.com/"
+  },
+  "sport-sepahan": {
+    "name": {
+      "fa": "سپاهان",
+      "en": "Sepahan SC"
+    },
+    "keywords": [
+      "فولاد مبارکه سپاهان",
+      "اصفهان",
+      "فوتبال",
+      "تیم ورزشی",
+      "باشگاه",
+      "sepahan",
+      "football"
+    ],
+    "added": "0.3.1",
+    "description": "باشگاه فولاد مبارکه سپاهان در اصفهان فعالیت می‌کند و تیم فوتبال آن با پیراهن زرد شناخته می‌شود.",
+    "website": "https://www.sepahansc.com/"
   },
   "sport-tractor": {
     "name": {
@@ -3710,6 +3851,25 @@
     "added": "0.1.8",
     "description": "تراکتور باشگاهی ورزشی در تبریز است که تیم فوتبال آن در لیگ برتر ایران بازی می‌کند.",
     "website": "https://tractor-club.com/"
+  },
+  "sport-zobahan": {
+    "name": {
+      "fa": "ذوب‌آهن اصفهان",
+      "en": "Zob Ahan FC"
+    },
+    "keywords": [
+      "ذوب آهن",
+      "ذوباهن",
+      "فوتبال",
+      "بسکتبال",
+      "باشگاه",
+      "تیم ورزشی",
+      "zobahan",
+      "football"
+    ],
+    "added": "0.3.1",
+    "description": "باشگاه ذوب‌آهن اصفهان در رشته‌های ورزشی مختلف از جمله فوتبال و بسکتبال تیم دارد.",
+    "website": "https://zobahanclub.com/"
   },
   "symbol-boteh": {
     "name": {
@@ -4036,6 +4196,27 @@
     "description": "زی‌تل برای ساختمان‌های مسکونی اینترنت ثابت بی‌سیم و برای کسب‌وکارها پهنای باند اختصاصی فراهم می‌کند.",
     "website": "https://zi-tel.com/"
   },
+  "transport-ata": {
+    "name": {
+      "fa": "هواپیمایی آتا",
+      "en": "ATA Airlines"
+    },
+    "keywords": [
+      "آتا ایر",
+      "آتاایر",
+      "هواپیما",
+      "پرواز",
+      "ایرلاین",
+      "حمل و نقل",
+      "بلیت هواپیما",
+      "ataair",
+      "airline",
+      "flight"
+    ],
+    "added": "0.3.1",
+    "description": "شرکت هواپیمایی آتا پروازهای مسافری در مسیرهای داخلی و بین‌المللی انجام می‌دهد.",
+    "website": "https://ataair.ir/"
+  },
   "transport-chapar": {
     "name": {
       "fa": "چاپار",
@@ -4046,15 +4227,16 @@
       "کالارسان چاپار",
       "ارسال",
       "پست",
-      "حمل و نقل",
       "باربری",
       "chaparnet",
       "delivery",
-      "shipping"
+      "shipping",
+      "پست و ارسال"
     ],
     "added": "0.3.0",
     "description": "شرکت کالارسانان چاپار بسته‌ها را در مسیرهای داخلی و بین‌المللی جابه‌جا می‌کند.",
-    "website": "https://www.chaparnet.com/"
+    "website": "https://www.chaparnet.com/",
+    "category": "shipping"
   },
   "transport-dekapost": {
     "name": {
@@ -4064,17 +4246,38 @@
     "keywords": [
       "دکا پست",
       "دکا‌پست",
-      "حمل و نقل",
       "ارسال",
       "پست",
       "مرسوله",
       "shipping",
       "delivery",
-      "dekapost"
+      "dekapost",
+      "پست و ارسال"
     ],
     "added": "0.3.0",
     "description": "دکاپست مرسوله‌ها را جمع‌آوری و توزیع می‌کند و امکان رهگیری بسته را در اختیار فرستنده و گیرنده می‌گذارد.",
-    "website": "https://dekapost.ir/"
+    "website": "https://dekapost.ir/",
+    "category": "shipping"
+  },
+  "transport-fadak": {
+    "name": {
+      "fa": "قطارهای فدک",
+      "en": "Fadak Trains"
+    },
+    "keywords": [
+      "قطار فدک",
+      "راه آهن",
+      "راه‌آهن",
+      "بلیت قطار",
+      "حمل و نقل",
+      "سفر ریلی",
+      "fadak",
+      "train",
+      "railway"
+    ],
+    "added": "0.3.1",
+    "description": "فدک با قطارهای مسافری پنج‌ستاره در مسیرهای ریلی بین شهرهای ایران فعالیت می‌کند.",
+    "website": "https://www.fadaktrains.com/"
   },
   "transport-iranair": {
     "name": {
@@ -4107,15 +4310,56 @@
       "ماه اکس",
       "ارسال",
       "پست",
-      "حمل و نقل",
       "باربری",
       "courier",
       "delivery",
-      "shipping"
+      "shipping",
+      "پست و ارسال"
     ],
     "added": "0.3.0",
     "description": "ماهکس برای ارسال بسته‌ها خدمات پست درون‌شهری، بین‌شهری و هوایی ارائه می‌دهد.",
-    "website": "https://mahex.com/"
+    "website": "https://mahex.com/",
+    "category": "shipping"
+  },
+  "transport-maxim": {
+    "name": {
+      "fa": "ماکسیم",
+      "en": "Maxim"
+    },
+    "keywords": [
+      "تاکسی ماکسیم",
+      "تاکسی اینترنتی",
+      "سفر شهری",
+      "حمل و نقل",
+      "تاکسی",
+      "taxi maxim",
+      "taximaxim"
+    ],
+    "added": "0.3.1",
+    "description": "ماکسیم امکان درخواست تاکسی و مشاهدهٔ هزینهٔ سفر پیش از ثبت درخواست را فراهم می‌کند.",
+    "website": "https://taximaxim.ir/"
+  },
+  "transport-qeshmair": {
+    "name": {
+      "fa": "هواپیمایی قشم‌ایر",
+      "en": "Qeshm Air"
+    },
+    "keywords": [
+      "قشم ایر",
+      "قشم‌ایر",
+      "قشم ایرلاین",
+      "پرواز",
+      "هواپیما",
+      "ایرلاین",
+      "حمل و نقل",
+      "بلیت هواپیما",
+      "qeshmair",
+      "airline",
+      "flight"
+    ],
+    "added": "0.3.1",
+    "description": "قشم‌ایر شرکت هواپیمایی ایرانی است که در مسیرهای داخلی و خارجی مسافر جابه‌جا می‌کند.",
+    "website": "https://www.qeshm-air.com/"
   },
   "transport-raja": {
     "name": {
@@ -4137,6 +4381,25 @@
     "added": "0.1.9",
     "description": "در سایت شرکت حمل‌ونقل ریلی رجا می‌توان بلیت قطارهای مسافری خرید.",
     "website": "https://www.raja.ir/"
+  },
+  "transport-snapp": {
+    "name": {
+      "fa": "اسنپ",
+      "en": "Snapp"
+    },
+    "keywords": [
+      "تاکسی",
+      "تاکسی اینترنتی",
+      "سفر شهری",
+      "حمل و نقل",
+      "اسنپ تاکسی",
+      "snapp taxi",
+      "taxi",
+      "ride hailing"
+    ],
+    "added": "0.3.1",
+    "description": "مسافران با اسنپ می‌توانند مبدأ و مقصد سفر را انتخاب کنند و تاکسی اینترنتی بگیرند.",
+    "website": "https://snapp.ir/"
   },
   "transport-tapsi": {
     "name": {

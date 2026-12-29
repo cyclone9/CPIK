@@ -1,5 +1,5 @@
 /* CPIK preview data. Icons do not need this file. */
-window.CPIK_VERSION = "0.3.0";
+window.CPIK_VERSION = "0.3.1";
 window.CPIK_CATEGORIES = [
   {
     "prefix": "bank",
@@ -962,6 +962,25 @@ window.CPIK_DATA = {
     "codepoint": "e046",
     "isNew": false
   },
+  "car-bahman": {
+    "name": {
+      "fa": "گروه بهمن",
+      "en": "Bahman Group"
+    },
+    "keywords": [
+      "بهمن موتور",
+      "بهمن‌موتور",
+      "خودروسازی",
+      "خودرو",
+      "بهمن دیزل",
+      "bahman motor"
+    ],
+    "added": "0.3.1",
+    "description": "گروه بهمن از طریق شرکت‌های زیرمجموعهٔ خود خودروهای سواری و تجاری تولید می‌کند.",
+    "website": "https://bahman.ir/",
+    "codepoint": "e0d4",
+    "isNew": true
+  },
   "car-irankhodro": {
     "name": {
       "fa": "ایران خودرو",
@@ -985,6 +1004,44 @@ window.CPIK_DATA = {
     "website": "https://www.ikco.ir/",
     "codepoint": "e082",
     "isNew": false
+  },
+  "car-kermanmotor": {
+    "name": {
+      "fa": "کرمان موتور",
+      "en": "Kerman Motor"
+    },
+    "keywords": [
+      "کرمان‌موتور",
+      "خودرو",
+      "خودروسازی",
+      "کی ام سی",
+      "کی‌ام‌سی",
+      "kmc",
+      "kermanmotor"
+    ],
+    "added": "0.3.1",
+    "description": "کرمان موتور خودروسازی در بم است که خودروهای سواری و پیکاپ با نام KMC تولید می‌کند.",
+    "website": "https://kermanmotor.com/",
+    "codepoint": "e0d5",
+    "isNew": true
+  },
+  "car-parskhodro": {
+    "name": {
+      "fa": "پارس‌خودرو",
+      "en": "Pars Khodro"
+    },
+    "keywords": [
+      "پارس خودرو",
+      "پارسخودرو",
+      "خودروسازی",
+      "اتومبیل",
+      "parskhodro"
+    ],
+    "added": "0.3.1",
+    "description": "پارس‌خودرو از شرکت‌های گروه سایپاست و در تولید و مونتاژ خودروهای سواری فعالیت می‌کند.",
+    "website": "https://www.parskhodro.ir/",
+    "codepoint": "e0d6",
+    "isNew": true
   },
   "car-saipa": {
     "name": {
@@ -3304,6 +3361,65 @@ window.CPIK_DATA = {
     "codepoint": "e040",
     "isNew": false
   },
+  "news-khabaronline": {
+    "name": {
+      "fa": "خبرآنلاین",
+      "en": "KhabarOnline"
+    },
+    "keywords": [
+      "خبر آنلاین",
+      "خبر‌آنلاین",
+      "خبرگزاری",
+      "رسانه",
+      "اخبار",
+      "khabar online",
+      "news"
+    ],
+    "added": "0.3.1",
+    "description": "خبرآنلاین خبر، گزارش و تحلیل دربارهٔ رویدادهای سیاسی، اجتماعی و اقتصادی منتشر می‌کند.",
+    "website": "https://www.khabaronline.ir/",
+    "codepoint": "e0d7",
+    "isNew": true
+  },
+  "news-mehr": {
+    "name": {
+      "fa": "خبرگزاری مهر",
+      "en": "Mehr News Agency"
+    },
+    "keywords": [
+      "خبر",
+      "اخبار",
+      "رسانه",
+      "خبرگزاری",
+      "مهرنیوز",
+      "mehrnews",
+      "news"
+    ],
+    "added": "0.3.1",
+    "description": "خبرگزاری مهر اخبار ایران و جهان را در حوزه‌هایی از جمله سیاست، جامعه، فرهنگ و ورزش پوشش می‌دهد.",
+    "website": "https://www.mehrnews.com/",
+    "codepoint": "e0d8",
+    "isNew": true
+  },
+  "news-tabnak": {
+    "name": {
+      "fa": "تابناک",
+      "en": "Tabnak"
+    },
+    "keywords": [
+      "رسانه",
+      "سایت خبری",
+      "خبر",
+      "اخبار",
+      "تحلیل",
+      "news"
+    ],
+    "added": "0.3.1",
+    "description": "تابناک پایگاهی خبری و تحلیلی است که رویدادهای ایران و جهان را پوشش می‌دهد.",
+    "website": "https://tabnak.ir/",
+    "codepoint": "e0d9",
+    "isNew": true
+  },
   "news-varzesh3": {
     "name": {
       "fa": "ورزش سه",
@@ -4152,6 +4268,27 @@ window.CPIK_DATA = {
     "codepoint": "e07b",
     "isNew": false
   },
+  "sport-foolad": {
+    "name": {
+      "fa": "فولاد خوزستان",
+      "en": "Foolad FC"
+    },
+    "keywords": [
+      "فولاد اهواز",
+      "فولاد خوزستان",
+      "باشگاه",
+      "تیم ورزشی",
+      "فوتبال",
+      "foolad",
+      "khuzestan",
+      "football"
+    ],
+    "added": "0.3.1",
+    "description": "فولاد خوزستان باشگاهی در اهواز است که در فوتبال بزرگسالان و رده‌های پایه فعالیت می‌کند.",
+    "website": "https://www.fooladfc.ir/",
+    "codepoint": "e0da",
+    "isNew": true
+  },
   "sport-persepolis": {
     "name": {
       "fa": "پرسپولیس",
@@ -4177,6 +4314,26 @@ window.CPIK_DATA = {
     "website": "https://fc-perspolis.com/",
     "codepoint": "e07c",
     "isNew": false
+  },
+  "sport-sepahan": {
+    "name": {
+      "fa": "سپاهان",
+      "en": "Sepahan SC"
+    },
+    "keywords": [
+      "فولاد مبارکه سپاهان",
+      "اصفهان",
+      "فوتبال",
+      "تیم ورزشی",
+      "باشگاه",
+      "sepahan",
+      "football"
+    ],
+    "added": "0.3.1",
+    "description": "باشگاه فولاد مبارکه سپاهان در اصفهان فعالیت می‌کند و تیم فوتبال آن با پیراهن زرد شناخته می‌شود.",
+    "website": "https://www.sepahansc.com/",
+    "codepoint": "e0db",
+    "isNew": true
   },
   "sport-tractor": {
     "name": {
@@ -4204,6 +4361,27 @@ window.CPIK_DATA = {
     "website": "https://tractor-club.com/",
     "codepoint": "e07d",
     "isNew": false
+  },
+  "sport-zobahan": {
+    "name": {
+      "fa": "ذوب‌آهن اصفهان",
+      "en": "Zob Ahan FC"
+    },
+    "keywords": [
+      "ذوب آهن",
+      "ذوباهن",
+      "فوتبال",
+      "بسکتبال",
+      "باشگاه",
+      "تیم ورزشی",
+      "zobahan",
+      "football"
+    ],
+    "added": "0.3.1",
+    "description": "باشگاه ذوب‌آهن اصفهان در رشته‌های ورزشی مختلف از جمله فوتبال و بسکتبال تیم دارد.",
+    "website": "https://zobahanclub.com/",
+    "codepoint": "e0dc",
+    "isNew": true
   },
   "symbol-boteh": {
     "name": {
@@ -4562,6 +4740,29 @@ window.CPIK_DATA = {
     "codepoint": "e07e",
     "isNew": false
   },
+  "transport-ata": {
+    "name": {
+      "fa": "هواپیمایی آتا",
+      "en": "ATA Airlines"
+    },
+    "keywords": [
+      "آتا ایر",
+      "آتاایر",
+      "هواپیما",
+      "پرواز",
+      "ایرلاین",
+      "حمل و نقل",
+      "بلیت هواپیما",
+      "ataair",
+      "airline",
+      "flight"
+    ],
+    "added": "0.3.1",
+    "description": "شرکت هواپیمایی آتا پروازهای مسافری در مسیرهای داخلی و بین‌المللی انجام می‌دهد.",
+    "website": "https://ataair.ir/",
+    "codepoint": "e0dd",
+    "isNew": true
+  },
   "transport-chapar": {
     "name": {
       "fa": "چاپار",
@@ -4572,15 +4773,16 @@ window.CPIK_DATA = {
       "کالارسان چاپار",
       "ارسال",
       "پست",
-      "حمل و نقل",
       "باربری",
       "chaparnet",
       "delivery",
-      "shipping"
+      "shipping",
+      "پست و ارسال"
     ],
     "added": "0.3.0",
     "description": "شرکت کالارسانان چاپار بسته‌ها را در مسیرهای داخلی و بین‌المللی جابه‌جا می‌کند.",
     "website": "https://www.chaparnet.com/",
+    "category": "shipping",
     "codepoint": "e0a3",
     "isNew": true
   },
@@ -4592,18 +4794,41 @@ window.CPIK_DATA = {
     "keywords": [
       "دکا پست",
       "دکا‌پست",
-      "حمل و نقل",
       "ارسال",
       "پست",
       "مرسوله",
       "shipping",
       "delivery",
-      "dekapost"
+      "dekapost",
+      "پست و ارسال"
     ],
     "added": "0.3.0",
     "description": "دکاپست مرسوله‌ها را جمع‌آوری و توزیع می‌کند و امکان رهگیری بسته را در اختیار فرستنده و گیرنده می‌گذارد.",
     "website": "https://dekapost.ir/",
+    "category": "shipping",
     "codepoint": "e0c2",
+    "isNew": true
+  },
+  "transport-fadak": {
+    "name": {
+      "fa": "قطارهای فدک",
+      "en": "Fadak Trains"
+    },
+    "keywords": [
+      "قطار فدک",
+      "راه آهن",
+      "راه‌آهن",
+      "بلیت قطار",
+      "حمل و نقل",
+      "سفر ریلی",
+      "fadak",
+      "train",
+      "railway"
+    ],
+    "added": "0.3.1",
+    "description": "فدک با قطارهای مسافری پنج‌ستاره در مسیرهای ریلی بین شهرهای ایران فعالیت می‌کند.",
+    "website": "https://www.fadaktrains.com/",
+    "codepoint": "e0de",
     "isNew": true
   },
   "transport-iranair": {
@@ -4639,16 +4864,61 @@ window.CPIK_DATA = {
       "ماه اکس",
       "ارسال",
       "پست",
-      "حمل و نقل",
       "باربری",
       "courier",
       "delivery",
-      "shipping"
+      "shipping",
+      "پست و ارسال"
     ],
     "added": "0.3.0",
     "description": "ماهکس برای ارسال بسته‌ها خدمات پست درون‌شهری، بین‌شهری و هوایی ارائه می‌دهد.",
     "website": "https://mahex.com/",
+    "category": "shipping",
     "codepoint": "e0a4",
+    "isNew": true
+  },
+  "transport-maxim": {
+    "name": {
+      "fa": "ماکسیم",
+      "en": "Maxim"
+    },
+    "keywords": [
+      "تاکسی ماکسیم",
+      "تاکسی اینترنتی",
+      "سفر شهری",
+      "حمل و نقل",
+      "تاکسی",
+      "taxi maxim",
+      "taximaxim"
+    ],
+    "added": "0.3.1",
+    "description": "ماکسیم امکان درخواست تاکسی و مشاهدهٔ هزینهٔ سفر پیش از ثبت درخواست را فراهم می‌کند.",
+    "website": "https://taximaxim.ir/",
+    "codepoint": "e0df",
+    "isNew": true
+  },
+  "transport-qeshmair": {
+    "name": {
+      "fa": "هواپیمایی قشم‌ایر",
+      "en": "Qeshm Air"
+    },
+    "keywords": [
+      "قشم ایر",
+      "قشم‌ایر",
+      "قشم ایرلاین",
+      "پرواز",
+      "هواپیما",
+      "ایرلاین",
+      "حمل و نقل",
+      "بلیت هواپیما",
+      "qeshmair",
+      "airline",
+      "flight"
+    ],
+    "added": "0.3.1",
+    "description": "قشم‌ایر شرکت هواپیمایی ایرانی است که در مسیرهای داخلی و خارجی مسافر جابه‌جا می‌کند.",
+    "website": "https://www.qeshm-air.com/",
+    "codepoint": "e0e0",
     "isNew": true
   },
   "transport-raja": {
@@ -4673,6 +4943,27 @@ window.CPIK_DATA = {
     "website": "https://www.raja.ir/",
     "codepoint": "e081",
     "isNew": false
+  },
+  "transport-snapp": {
+    "name": {
+      "fa": "اسنپ",
+      "en": "Snapp"
+    },
+    "keywords": [
+      "تاکسی",
+      "تاکسی اینترنتی",
+      "سفر شهری",
+      "حمل و نقل",
+      "اسنپ تاکسی",
+      "snapp taxi",
+      "taxi",
+      "ride hailing"
+    ],
+    "added": "0.3.1",
+    "description": "مسافران با اسنپ می‌توانند مبدأ و مقصد سفر را انتخاب کنند و تاکسی اینترنتی بگیرند.",
+    "website": "https://snapp.ir/",
+    "codepoint": "e0e1",
+    "isNew": true
   },
   "transport-tapsi": {
     "name": {
