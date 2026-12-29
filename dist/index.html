@@ -51,7 +51,7 @@
       } catch { }
     })();
   </script>
-  <link rel="stylesheet" href="cpik.css?v=124408b3be">
+  <link rel="stylesheet" href="cpik.css?v=ebe8f7bb7f">
   <style>
     @font-face {
       font-family: "Vazirmatn";
@@ -907,6 +907,30 @@
       }
     }
 
+    .detail-brand {
+      margin-block: 0.875rem;
+      font-size: var(--fs-s);
+      line-height: 1.85;
+    }
+
+    .detail-brand p {
+      margin: 0;
+    }
+
+    .detail-brand a {
+      color: var(--accent-text);
+      text-underline-offset: 0.2em;
+      overflow-wrap: anywhere;
+    }
+
+    .detail-brand a:not([hidden]) {
+      display: inline-flex;
+      gap: 0.375rem;
+      align-items: center;
+      min-height: 2rem;
+      max-width: 100%;
+    }
+
     .detail-info {
       display: grid;
       grid-template-columns: auto minmax(0, 1fr);
@@ -1406,6 +1430,26 @@
       <h2 id="icons-title" class="sr-only" data-i18n="navIcons">آیکون‌ها</h2>
       <div class="wrap">
         <div id="icon-gallery" class="gallery">
+          <div class="preview" data-name="transport-tapsi">
+            <button class="inner" type="button"><i class="cpik-transport-tapsi" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">transport-tapsi</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-transport-tapsi">cpik-transport-tapsi</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
           <div class="preview" data-name="transport-raja">
             <button class="inner" type="button"><i class="cpik-transport-raja" aria-hidden="true"></i></button>
             <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
@@ -1423,6 +1467,26 @@
                 </button>
               </div>
               <code class="class-name" title="cpik-transport-raja">cpik-transport-raja</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="transport-mahex">
+            <button class="inner" type="button"><i class="cpik-transport-mahex" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">transport-mahex</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-transport-mahex">cpik-transport-mahex</code>
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
@@ -1446,6 +1510,46 @@
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
+          <div class="preview" data-name="transport-dekapost">
+            <button class="inner" type="button"><i class="cpik-transport-dekapost" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">transport-dekapost</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-transport-dekapost">cpik-transport-dekapost</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="transport-chapar">
+            <button class="inner" type="button"><i class="cpik-transport-chapar" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">transport-chapar</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-transport-chapar">cpik-transport-chapar</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
           <div class="preview" data-name="telecom-zitel">
             <button class="inner" type="button"><i class="cpik-telecom-zitel" aria-hidden="true"></i></button>
             <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
@@ -1463,6 +1567,26 @@
                 </button>
               </div>
               <code class="class-name" title="cpik-telecom-zitel">cpik-telecom-zitel</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="telecom-tci">
+            <button class="inner" type="button"><i class="cpik-telecom-tci" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">telecom-tci</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-telecom-tci">cpik-telecom-tci</code>
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
@@ -1486,6 +1610,26 @@
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
+          <div class="preview" data-name="telecom-sabanet">
+            <button class="inner" type="button"><i class="cpik-telecom-sabanet" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">telecom-sabanet</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-telecom-sabanet">cpik-telecom-sabanet</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
           <div class="preview" data-name="telecom-rightel">
             <button class="inner" type="button"><i class="cpik-telecom-rightel" aria-hidden="true"></i></button>
             <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
@@ -1503,6 +1647,26 @@
                 </button>
               </div>
               <code class="class-name" title="cpik-telecom-rightel">cpik-telecom-rightel</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="telecom-pishgaman">
+            <button class="inner" type="button"><i class="cpik-telecom-pishgaman" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">telecom-pishgaman</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-telecom-pishgaman">cpik-telecom-pishgaman</code>
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
@@ -1766,6 +1930,26 @@
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
+          <div class="preview" data-name="socialmedia-wisgoon">
+            <button class="inner" type="button"><i class="cpik-socialmedia-wisgoon" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">socialmedia-wisgoon</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-socialmedia-wisgoon">cpik-socialmedia-wisgoon</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
           <div class="preview" data-name="socialmedia-virgool">
             <button class="inner" type="button"><i class="cpik-socialmedia-virgool" aria-hidden="true"></i></button>
             <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
@@ -1786,6 +1970,26 @@
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
+          <div class="preview" data-name="socialmedia-splus">
+            <button class="inner" type="button"><i class="cpik-socialmedia-splus" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">socialmedia-splus</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-socialmedia-splus">cpik-socialmedia-splus</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
           <div class="preview" data-name="socialmedia-rubika">
             <button class="inner" type="button"><i class="cpik-socialmedia-rubika" aria-hidden="true"></i></button>
             <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
@@ -1803,6 +2007,66 @@
                 </button>
               </div>
               <code class="class-name" title="cpik-socialmedia-rubika">cpik-socialmedia-rubika</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="socialmedia-igap">
+            <button class="inner" type="button"><i class="cpik-socialmedia-igap" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">socialmedia-igap</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-socialmedia-igap">cpik-socialmedia-igap</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="socialmedia-gap">
+            <button class="inner" type="button"><i class="cpik-socialmedia-gap" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">socialmedia-gap</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-socialmedia-gap">cpik-socialmedia-gap</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="socialmedia-eitaa">
+            <button class="inner" type="button"><i class="cpik-socialmedia-eitaa" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">socialmedia-eitaa</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-socialmedia-eitaa">cpik-socialmedia-eitaa</code>
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
@@ -2206,6 +2470,26 @@
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
+          <div class="preview" data-name="platform-namasha">
+            <button class="inner" type="button"><i class="cpik-platform-namasha" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">platform-namasha</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-platform-namasha">cpik-platform-namasha</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
           <div class="preview" data-name="platform-filmnet">
             <button class="inner" type="button"><i class="cpik-platform-filmnet" aria-hidden="true"></i></button>
             <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
@@ -2403,6 +2687,166 @@
                 </button>
               </div>
               <code class="class-name" title="cpik-news-digiato">cpik-news-digiato</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="metals-wallgold">
+            <button class="inner" type="button"><i class="cpik-metals-wallgold" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">metals-wallgold</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-metals-wallgold">cpik-metals-wallgold</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="metals-talasea">
+            <button class="inner" type="button"><i class="cpik-metals-talasea" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">metals-talasea</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-metals-talasea">cpik-metals-talasea</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="metals-noghresea">
+            <button class="inner" type="button"><i class="cpik-metals-noghresea" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">metals-noghresea</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-metals-noghresea">cpik-metals-noghresea</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="metals-nargold">
+            <button class="inner" type="button"><i class="cpik-metals-nargold" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">metals-nargold</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-metals-nargold">cpik-metals-nargold</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="metals-milli">
+            <button class="inner" type="button"><i class="cpik-metals-milli" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">metals-milli</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-metals-milli">cpik-metals-milli</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="metals-meschi">
+            <button class="inner" type="button"><i class="cpik-metals-meschi" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">metals-meschi</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-metals-meschi">cpik-metals-meschi</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="metals-melligold">
+            <button class="inner" type="button"><i class="cpik-metals-melligold" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">metals-melligold</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-metals-melligold">cpik-metals-melligold</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="metals-kifetala">
+            <button class="inner" type="button"><i class="cpik-metals-kifetala" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">metals-kifetala</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-metals-kifetala">cpik-metals-kifetala</code>
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
@@ -3266,6 +3710,46 @@
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
+          <div class="preview" data-name="insurance-pasargad">
+            <button class="inner" type="button"><i class="cpik-insurance-pasargad" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">insurance-pasargad</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-insurance-pasargad">cpik-insurance-pasargad</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="insurance-parsian">
+            <button class="inner" type="button"><i class="cpik-insurance-parsian" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">insurance-parsian</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-insurance-parsian">cpik-insurance-parsian</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
           <div class="preview" data-name="insurance-ma">
             <button class="inner" type="button"><i class="cpik-insurance-ma" aria-hidden="true"></i></button>
             <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
@@ -3283,6 +3767,26 @@
                 </button>
               </div>
               <code class="class-name" title="cpik-insurance-ma">cpik-insurance-ma</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="insurance-kowsar">
+            <button class="inner" type="button"><i class="cpik-insurance-kowsar" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">insurance-kowsar</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-insurance-kowsar">cpik-insurance-kowsar</code>
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
@@ -3326,6 +3830,26 @@
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
+          <div class="preview" data-name="insurance-dana">
+            <button class="inner" type="button"><i class="cpik-insurance-dana" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">insurance-dana</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-insurance-dana">cpik-insurance-dana</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
           <div class="preview" data-name="insurance-asia">
             <button class="inner" type="button"><i class="cpik-insurance-asia" aria-hidden="true"></i></button>
             <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
@@ -3346,6 +3870,126 @@
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
+          <div class="preview" data-name="insurance-alborz">
+            <button class="inner" type="button"><i class="cpik-insurance-alborz" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">insurance-alborz</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-insurance-alborz">cpik-insurance-alborz</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="gov-tamin">
+            <button class="inner" type="button"><i class="cpik-gov-tamin" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">gov-tamin</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-gov-tamin">cpik-gov-tamin</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="gov-police-man">
+            <button class="inner" type="button"><i class="cpik-gov-police-man" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">gov-police-man</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-gov-police-man">cpik-gov-police-man</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="gov-mytax">
+            <button class="inner" type="button"><i class="cpik-gov-mytax" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">gov-mytax</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-gov-mytax">cpik-gov-mytax</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="gov-ihio">
+            <button class="inner" type="button"><i class="cpik-gov-ihio" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">gov-ihio</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-gov-ihio">cpik-gov-ihio</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="gov-gazman">
+            <button class="inner" type="button"><i class="cpik-gov-gazman" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">gov-gazman</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-gov-gazman">cpik-gov-gazman</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
           <div class="preview" data-name="gov-e-namad">
             <button class="inner" type="button"><i class="cpik-gov-e-namad" aria-hidden="true"></i></button>
             <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
@@ -3363,6 +4007,66 @@
                 </button>
               </div>
               <code class="class-name" title="cpik-gov-e-namad">cpik-gov-e-namad</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="gov-dolatman">
+            <button class="inner" type="button"><i class="cpik-gov-dolatman" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">gov-dolatman</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-gov-dolatman">cpik-gov-dolatman</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="gov-barghman">
+            <button class="inner" type="button"><i class="cpik-gov-barghman" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">gov-barghman</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-gov-barghman">cpik-gov-barghman</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="gov-adliran">
+            <button class="inner" type="button"><i class="cpik-gov-adliran" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">gov-adliran</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-gov-adliran">cpik-gov-adliran</code>
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
@@ -3423,6 +4127,46 @@
                 </button>
               </div>
               <code class="class-name" title="cpik-finance-snapppay">cpik-finance-snapppay</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="finance-paystar">
+            <button class="inner" type="button"><i class="cpik-finance-paystar" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">finance-paystar</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-finance-paystar">cpik-finance-paystar</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="finance-payping">
+            <button class="inner" type="button"><i class="cpik-finance-payping" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">finance-payping</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-finance-payping">cpik-finance-payping</code>
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
@@ -3503,6 +4247,26 @@
                 </button>
               </div>
               <code class="class-name" title="cpik-cyclone-rooberoo">cpik-cyclone-rooberoo</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="cyclone-mp9ts">
+            <button class="inner" type="button"><i class="cpik-cyclone-mp9ts" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">cyclone-mp9ts</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-cyclone-mp9ts">cpik-cyclone-mp9ts</code>
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
@@ -3686,6 +4450,126 @@
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
+          <div class="preview" data-name="cyclone-cpab">
+            <button class="inner" type="button"><i class="cpik-cyclone-cpab" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">cyclone-cpab</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-cyclone-cpab">cpik-cyclone-cpab</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="cyclone-aishelf">
+            <button class="inner" type="button"><i class="cpik-cyclone-aishelf" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">cyclone-aishelf</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-cyclone-aishelf">cpik-cyclone-aishelf</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="cyclone-aipulse">
+            <button class="inner" type="button"><i class="cpik-cyclone-aipulse" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">cyclone-aipulse</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-cyclone-aipulse">cpik-cyclone-aipulse</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="crypto-wallex">
+            <button class="inner" type="button"><i class="cpik-crypto-wallex" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">crypto-wallex</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-crypto-wallex">cpik-crypto-wallex</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="crypto-tabdeal">
+            <button class="inner" type="button"><i class="cpik-crypto-tabdeal" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">crypto-tabdeal</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-crypto-tabdeal">cpik-crypto-tabdeal</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="crypto-ramzinex">
+            <button class="inner" type="button"><i class="cpik-crypto-ramzinex" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">crypto-ramzinex</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-crypto-ramzinex">cpik-crypto-ramzinex</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
           <div class="preview" data-name="crypto-nobitex">
             <button class="inner" type="button"><i class="cpik-crypto-nobitex" aria-hidden="true"></i></button>
             <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
@@ -3703,6 +4587,66 @@
                 </button>
               </div>
               <code class="class-name" title="cpik-crypto-nobitex">cpik-crypto-nobitex</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="crypto-narbit">
+            <button class="inner" type="button"><i class="cpik-crypto-narbit" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">crypto-narbit</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-crypto-narbit">cpik-crypto-narbit</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="crypto-bitpin">
+            <button class="inner" type="button"><i class="cpik-crypto-bitpin" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">crypto-bitpin</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-crypto-bitpin">cpik-crypto-bitpin</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="crypto-arzdigital">
+            <button class="inner" type="button"><i class="cpik-crypto-arzdigital" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">crypto-arzdigital</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-crypto-arzdigital">cpik-crypto-arzdigital</code>
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
@@ -4506,6 +5450,226 @@
               <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
             </div>
           </div>
+          <div class="preview" data-name="appstore-sibirani">
+            <button class="inner" type="button"><i class="cpik-appstore-sibirani" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">appstore-sibirani</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-appstore-sibirani">cpik-appstore-sibirani</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="appstore-sibche">
+            <button class="inner" type="button"><i class="cpik-appstore-sibche" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">appstore-sibche</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-appstore-sibche">cpik-appstore-sibche</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="appstore-sibapp">
+            <button class="inner" type="button"><i class="cpik-appstore-sibapp" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">appstore-sibapp</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-appstore-sibapp">cpik-appstore-sibapp</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="appstore-myket">
+            <button class="inner" type="button"><i class="cpik-appstore-myket" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">appstore-myket</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-appstore-myket">cpik-appstore-myket</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="appstore-iapps">
+            <button class="inner" type="button"><i class="cpik-appstore-iapps" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">appstore-iapps</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-appstore-iapps">cpik-appstore-iapps</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="appstore-anardoni">
+            <button class="inner" type="button"><i class="cpik-appstore-anardoni" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">appstore-anardoni</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-appstore-anardoni">cpik-appstore-anardoni</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="ai-zigap">
+            <button class="inner" type="button"><i class="cpik-ai-zigap" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">ai-zigap</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-ai-zigap">cpik-ai-zigap</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="ai-novika">
+            <button class="inner" type="button"><i class="cpik-ai-novika" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">ai-novika</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-ai-novika">cpik-ai-novika</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="ai-houshyar24">
+            <button class="inner" type="button"><i class="cpik-ai-houshyar24" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">ai-houshyar24</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-ai-houshyar24">cpik-ai-houshyar24</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="ai-hoosha">
+            <button class="inner" type="button"><i class="cpik-ai-hoosha" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">ai-hoosha</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-ai-hoosha">cpik-ai-hoosha</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+          <div class="preview" data-name="ai-avalai">
+            <button class="inner" type="button"><i class="cpik-ai-avalai" aria-hidden="true"></i></button>
+            <span class="badge-new" data-i18n="newBadge" hidden>تازه</span>
+            <div class="caption">
+              <div class="card-bottom">
+                <bdi class="brand-name" dir="auto">ai-avalai</bdi>
+                <button class="copy-button" type="button" data-state="idle">
+                  <svg class="ui-icon copy-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="9" y="9" width="12" height="12" rx="2" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <svg class="ui-icon copy-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </button>
+              </div>
+              <code class="class-name" title="cpik-ai-avalai">cpik-ai-avalai</code>
+              <span class="copy-feedback sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
         </div>
 
         <div id="empty-message" class="empty" hidden>
@@ -4626,6 +5790,16 @@
       <button id="detail-color-reset" class="text-button" type="button" data-i18n="resetColor">رنگ پیش‌فرض</button>
     </div>
 
+    <div class="detail-brand" id="detail-brand" hidden>
+      <p id="brand-description"></p>
+      <a id="brand-link" href="" target="_blank" rel="noopener noreferrer" hidden>
+        <bdi dir="ltr"></bdi>
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M14 4h6v6m0-6L10 14M10 5H5v14h14v-5"/>
+        </svg>
+      </a>
+    </div>
+
     <dl class="detail-info">
       <dt data-i18n="englishName">نام انگلیسی</dt>
       <dd id="detail-en" dir="ltr"></dd>
@@ -4652,9 +5826,8 @@
     <div class="wrap">
       <p lang="en" dir="ltr">
         &copy; <span id="copyright-years">2026</span>
-        <a href="https://cyclone9.dev/cpik">CyClone</a>
-        · <bdi dir="ltr">CPIK - CyClone Power Icon Kit</bdi>
-        · <span data-version-output="Version "></span>
+        <a href="https://cyclone9.dev">CyClone</a>
+        · <bdi dir="ltr">CPIK <span data-version-output="v"></span></bdi>
       </p>
     </div>
   </footer>
@@ -4665,7 +5838,7 @@
     </svg>
   </button>
 
-  <script src="./cpik.js?v=f0c938bfda"></script>
+  <script src="./cpik.js?v=293aafc7c9"></script>
 
   <script>
     const root = document.documentElement;
@@ -4802,6 +5975,11 @@
       return prefixes.has(prefix) ? prefix : 'other';
     }
 
+    // Keep retired gallery entries available to existing users of the font.
+    for (const card of document.querySelectorAll('#icon-gallery .preview')) {
+      if (metadata[card.dataset.name]?.hidden === true) card.remove();
+    }
+
     const icons = Array.from(
       document.querySelectorAll('#icon-gallery .preview'),
       element => {
@@ -4831,7 +6009,7 @@
           copyButton: element.querySelector('.copy-button'),
           feedback: element.querySelector('.copy-feedback'),
           html: `<i class="${iconClass}" aria-hidden="true"></i>`,
-          category: getCategory(key),
+          category: prefixes.has(entry.category) ? entry.category : getCategory(key),
           searchText: normalize([key, names.fa, names.en, ...keywords].join(' ')),
           state: 'idle',
           busy: false,
@@ -5384,6 +6562,28 @@
     const sizeOutput = document.getElementById('detail-size-out');
     const colorInput = document.getElementById('detail-color');
     const detailFeedback = document.getElementById('detail-feedback');
+    const brandPanel = document.getElementById('detail-brand');
+    const brandDescription = document.getElementById('brand-description');
+    const brandLink = document.getElementById('brand-link');
+
+    function showBrand(icon) {
+      const { description, website } = metadata[icon.key] || {};
+      brandPanel.hidden = !description;
+      brandDescription.textContent = description || '';
+      brandLink.hidden = true;
+      brandLink.removeAttribute('href');
+      brandLink.removeAttribute('aria-label');
+      brandLink.querySelector('bdi').textContent = '';
+      if (!description || !website) return;
+      let url;
+      try { url = new URL(website); } catch { return; }
+      if (url.protocol !== 'https:' || url.username || url.password) return;
+      brandLink.href = url.href;
+      const domain = url.hostname.replace(/^www\./, '');
+      brandLink.querySelector('bdi').textContent = domain;
+      brandLink.setAttribute('aria-label', `وب‌سایت ${icon.names.fa}، ${domain}، در زبانهٔ جدید`);
+      brandLink.hidden = false;
+    }
     let current = null;
 
     const copyActions = Array.from(dialog.querySelectorAll('[data-copy]'), button => ({
@@ -5452,6 +6652,8 @@
       document.getElementById('detail-category').textContent = category ? category[language] : words.other;
       document.getElementById('detail-added').textContent = icon.added ? `v${icon.added}` : '';
       detailIcon.className = icon.iconClass;
+      showBrand(icon);
+      dialog.scrollTop = 0;
 
       for (const action of copyActions) {
         clearTimeout(action.resetTimer);

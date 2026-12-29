@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 926.352 1024.020">
+<!-- Adapted from https://github.com/persianlabs/icons/blob/main/packages/icons/assets/insurance/mono/dana.svg
+MIT License
+
+Copyright (c) 2026 Persian Labs contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+-->
+<path d="M560.99056,0.01c43.187,43.15 86.336,86.335 129.52,129.485c27.974,27.737 55.51,55.916 83.721,83.381c-60.702,60.533 -121.236,121.235 -181.903,181.835c-9.642,9.338 -18.74,19.283 -28.688,28.281c102.12,0.407 204.278,0.101 306.399,0.17c23.323,43.525 41.996,89.968 50.757,138.719c7.842,42.606 7.605,86.775 -2.242,129.043c-8.896,39.789 -26.414,77.237 -48.48,111.357c-100.051,-0.136 -200.068,0.067 -300.12,-0.101c13.58,-10.219 27.908,-19.454 41.046,-30.286c21.898,-17.143 42.54,-36.021 60.635,-57.137c16.703,-19.827 31.234,-42.031 39.179,-66.882c6.689,-19.997 7.977,-41.69 3.802,-62.331c-5.16,-24.785 -17.859,-47.362 -33.747,-66.815c-27.737,-33.438 -63.045,-59.581 -99.812,-82.328c-6.758,-3.97 -13.242,-8.451 -20.506,-11.508v0c-70.719,-70.751 -141.47,-141.502 -212.189,-212.221c70.889,-70.888 141.776,-141.74 212.628,-212.662zM179.97056,291.913c50.348,-35.173 107.112,-60.296 165.641,-78.357c0,69.869 0,139.738 0,209.608c69.835,0 139.673,0 209.508,0c-0.069,126.362 0,252.724 -0.069,379.085c-69.8,0 -139.635,0 -209.438,0c-0.101,73.909 0.17,147.853 -0.136,221.761c-50.517,-16.738 -99.404,-38.94 -144.049,-68.07c-41.589,-26.787 -79.239,-59.719 -110.881,-97.775c-34.697,-42.066 -61.483,-90.886 -76.354,-143.44c-14.836,-51.196 -18.061,-105.651 -9.54,-158.24c11.068,-69.225 43.117,-134.408 88.881,-187.234c25.089,-29.572 54.592,-55.203 86.403,-77.339zM280.22556,459.32c-39.009,27.634 -70.719,67.865 -81.685,115.021c-6.79,28.858 -5.636,59.616 3.904,87.728c14.123,43.522 46.648,79.442 85.657,102.528c17.654,11.034 37.14,18.674 56.628,25.735c0.338,-122.12 0.067,-244.203 0.136,-366.32c-22.713,9.37 -44.678,20.878 -64.64,35.273z"/>
+</svg>

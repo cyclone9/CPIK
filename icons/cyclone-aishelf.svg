@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="AiShelf">
+<path fill="#231A18" d="M4 20Q4 16 8 16H16Q20 16 20 20V48H4ZM44 20Q44 16 48 16H56Q60 16 60 20V48H44ZM4 52H60Q62 52 62 54V56Q62 60 58 60H6Q2 60 2 56V54Q2 52 4 52Z"/>
+<path fill-rule="evenodd" fill="#231A18" d="M24 8Q24 4 28 4H36Q40 4 40 8V41L32 35L24 41Z"/>
+</svg>

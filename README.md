@@ -4,7 +4,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cpik-lockup-on-dark.svg"><img src="assets/cpik-lockup-on-light.svg" alt="CPIK" width="300"></picture></p>
 
-نسخه‌ی 0.2.1. تغییرات را در [CHANGELOG.md](CHANGELOG.md) ببینید.
+نسخه‌ی 0.3.0. تغییرات را در [CHANGELOG.md](CHANGELOG.md) ببینید.
 
 **برندهای ایرانی، در یک کیت آیکون.**
 
@@ -14,7 +14,7 @@
 
 <p align="center" dir="rtl">نگاهی ۳۰ ثانیه‌ای به CPIK. <a href="assets/cpik-video-fa.mp4?raw=true">دانلود ویدیو (MP4، ۲ مگابایت)</a></p>
 
-همه‌ی آیکون‌ها را در صفحه‌ی پیش‌نمایش ببینید و جستجو کنید: https://cpik.cyclone9.dev/
+در [پیش‌نمایش CPIK](https://cpik.cyclone9.dev/) آیکون‌ها را با نام فارسی، انگلیسی یا کلیدواژه پیدا کنید. روی هر نشان بزنید تا اندازه و رنگش را تغییر دهید و کد آن را کپی کنید. در همین پنجره معرفی کوتاه برند و پیوند وب‌سایتش را هم می‌بینید.
 
 صفحه‌ی معرفی CPIK در سایت CyClone: https://cyclone9.dev/cpik
 
@@ -53,7 +53,7 @@
 <div dir="ltr">
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@cyclone9/cpik@0.2.0/dist/cpik.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@cyclone9/cpik@0.3.0/dist/cpik.min.css">
 ```
 
 </div>
@@ -143,7 +143,7 @@ npm run preview -- 8080    # serves dist/ on http://127.0.0.1:8080
 
 ۱. آن را به‌صورت SVG تک‌رنگ در پوشه‌ی `icons/` ذخیره کنید، با نام `<prefix>-<name>.svg` و فقط با حروف کوچک لاتین، رقم و خط تیره.
 
-۲. نام فارسی و انگلیسی و کلیدواژه‌های جستجوی آن را به `config/metadata.json` اضافه کنید.
+۲. نام فارسی و انگلیسی و کلیدواژه‌های جستجو را به `config/metadata.json` اضافه کنید. برای برندها، معرفی کوتاه را در `description` و نشانی رسمی HTTPS را در `website` بنویسید. هنگام بازطراحی، نسخه‌ی اولیه‌ی `added` را حفظ و نسخه‌ی جدید را در `updated` ثبت کنید.
 
 ۳. دستور `npm run build` را اجرا کنید.
 

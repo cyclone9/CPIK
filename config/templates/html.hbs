@@ -907,6 +907,30 @@
       }
     }
 
+    .detail-brand {
+      margin-block: 0.875rem;
+      font-size: var(--fs-s);
+      line-height: 1.85;
+    }
+
+    .detail-brand p {
+      margin: 0;
+    }
+
+    .detail-brand a {
+      color: var(--accent-text);
+      text-underline-offset: 0.2em;
+      overflow-wrap: anywhere;
+    }
+
+    .detail-brand a:not([hidden]) {
+      display: inline-flex;
+      gap: 0.375rem;
+      align-items: center;
+      min-height: 2rem;
+      max-width: 100%;
+    }
+
     .detail-info {
       display: grid;
       grid-template-columns: auto minmax(0, 1fr);
@@ -1548,6 +1572,16 @@
       <button id="detail-color-reset" class="text-button" type="button" data-i18n="resetColor">رنگ پیش‌فرض</button>
     </div>
 
+    <div class="detail-brand" id="detail-brand" hidden>
+      <p id="brand-description"></p>
+      <a id="brand-link" href="" target="_blank" rel="noopener noreferrer" hidden>
+        <bdi dir="ltr"></bdi>
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M14 4h6v6m0-6L10 14M10 5H5v14h14v-5"/>
+        </svg>
+      </a>
+    </div>
+
     <dl class="detail-info">
       <dt data-i18n="englishName">نام انگلیسی</dt>
       <dd id="detail-en" dir="ltr"></dd>
@@ -1574,9 +1608,8 @@
     <div class="wrap">
       <p lang="en" dir="ltr">
         &copy; <span id="copyright-years">2026</span>
-        <a href="https://cyclone9.dev/cpik">CyClone</a>
-        · <bdi dir="ltr">CPIK - CyClone Power Icon Kit</bdi>
-        · <span data-version-output="Version "></span>
+        <a href="https://cyclone9.dev">CyClone</a>
+        · <bdi dir="ltr">CPIK <span data-version-output="v"></span></bdi>
       </p>
     </div>
   </footer>
@@ -1724,6 +1757,11 @@
       return prefixes.has(prefix) ? prefix : 'other';
     }
 
+    // Keep retired gallery entries available to existing users of the font.
+    for (const card of document.querySelectorAll('#icon-gallery .preview')) {
+      if (metadata[card.dataset.name]?.hidden === true) card.remove();
+    }
+
     const icons = Array.from(
       document.querySelectorAll('#icon-gallery .preview'),
       element => {
@@ -1753,7 +1791,7 @@
           copyButton: element.querySelector('.copy-button'),
           feedback: element.querySelector('.copy-feedback'),
           html: `<i class="${iconClass}" aria-hidden="true"></i>`,
-          category: getCategory(key),
+          category: prefixes.has(entry.category) ? entry.category : getCategory(key),
           searchText: normalize([key, names.fa, names.en, ...keywords].join(' ')),
           state: 'idle',
           busy: false,
@@ -2306,6 +2344,28 @@
     const sizeOutput = document.getElementById('detail-size-out');
     const colorInput = document.getElementById('detail-color');
     const detailFeedback = document.getElementById('detail-feedback');
+    const brandPanel = document.getElementById('detail-brand');
+    const brandDescription = document.getElementById('brand-description');
+    const brandLink = document.getElementById('brand-link');
+
+    function showBrand(icon) {
+      const { description, website } = metadata[icon.key] || {};
+      brandPanel.hidden = !description;
+      brandDescription.textContent = description || '';
+      brandLink.hidden = true;
+      brandLink.removeAttribute('href');
+      brandLink.removeAttribute('aria-label');
+      brandLink.querySelector('bdi').textContent = '';
+      if (!description || !website) return;
+      let url;
+      try { url = new URL(website); } catch { return; }
+      if (url.protocol !== 'https:' || url.username || url.password) return;
+      brandLink.href = url.href;
+      const domain = url.hostname.replace(/^www\./, '');
+      brandLink.querySelector('bdi').textContent = domain;
+      brandLink.setAttribute('aria-label', `وب‌سایت ${icon.names.fa}، ${domain}، در زبانهٔ جدید`);
+      brandLink.hidden = false;
+    }
     let current = null;
 
     const copyActions = Array.from(dialog.querySelectorAll('[data-copy]'), button => ({
@@ -2374,6 +2434,8 @@
       document.getElementById('detail-category').textContent = category ? category[language] : words.other;
       document.getElementById('detail-added').textContent = icon.added ? `v${icon.added}` : '';
       detailIcon.className = icon.iconClass;
+      showBrand(icon);
+      dialog.scrollTop = 0;
 
       for (const action of copyActions) {
         clearTimeout(action.resetTimer);

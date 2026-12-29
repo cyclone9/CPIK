@@ -63,14 +63,14 @@ function writeMetadata(version) {
 
         const entry = metadata[icon] || { name: { fa: icon, en: icon }, keywords: [] };
 
-        // "New" means added in the current minor line (X.Y.0 up to the version being built) or
+        // "New" means added or redesigned in the current minor line (X.Y.0 up to the version being built) or
         // in one still to come, so a patch release keeps the badges of its minor release.
         // Stored per icon rather than read from git tags, so a CI checkout without tag
         // history builds the same dist/.
         data[icon] = {
             ...entry,
             codepoint: codepoints[icon].toString(16),
-            isNew: Boolean(entry.added) && compareVersions(entry.added, newSince) >= 0
+            isNew: [entry.added, entry.updated].some(version => version && compareVersions(version, newSince) >= 0)
         };
     }
 

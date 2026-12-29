@@ -5,8 +5,8 @@
  */
 @font-face {
     font-family: "cpik";
-    src: url("./cpik.woff2?89cfbf07097c9e29db84d8014a659f76") format("woff2"),
-url("./cpik.woff?89cfbf07097c9e29db84d8014a659f76") format("woff");
+    src: url("./cpik.woff2?a64072eac00b16164c1b43c74afa2c5f") format("woff2"),
+url("./cpik.woff?a64072eac00b16164c1b43c74afa2c5f") format("woff");
     font-display: block;
 }
 
@@ -643,6 +643,234 @@ url("./cpik.woff?89cfbf07097c9e29db84d8014a659f76") format("woff");
 
 .cpik-cyclone-rooberoo::before {
     content: "\e09a";
+}
+
+.cpik-ai-hoosha::before {
+    content: "\e09b";
+}
+
+.cpik-ai-novika::before {
+    content: "\e09c";
+}
+
+.cpik-cyclone-aipulse::before {
+    content: "\e09d";
+}
+
+.cpik-cyclone-aishelf::before {
+    content: "\e09e";
+}
+
+.cpik-cyclone-cpab::before {
+    content: "\e09f";
+}
+
+.cpik-cyclone-mp9ts::before {
+    content: "\e0a0";
+}
+
+.cpik-transport-tapsi::before {
+    content: "\e0a1";
+}
+
+.cpik-crypto-narbit::before {
+    content: "\e0a2";
+}
+
+.cpik-transport-chapar::before {
+    content: "\e0a3";
+}
+
+.cpik-transport-mahex::before {
+    content: "\e0a4";
+}
+
+.cpik-ai-avalai::before {
+    content: "\e0a5";
+}
+
+.cpik-ai-houshyar24::before {
+    content: "\e0a6";
+}
+
+.cpik-ai-zigap::before {
+    content: "\e0a7";
+}
+
+.cpik-crypto-arzdigital::before {
+    content: "\e0a8";
+}
+
+.cpik-metals-kifetala::before {
+    content: "\e0a9";
+}
+
+.cpik-metals-melligold::before {
+    content: "\e0aa";
+}
+
+.cpik-metals-milli::before {
+    content: "\e0ab";
+}
+
+.cpik-metals-nargold::before {
+    content: "\e0ac";
+}
+
+.cpik-crypto-bitpin::before {
+    content: "\e0ad";
+}
+
+.cpik-crypto-ramzinex::before {
+    content: "\e0ae";
+}
+
+.cpik-crypto-tabdeal::before {
+    content: "\e0af";
+}
+
+.cpik-crypto-wallex::before {
+    content: "\e0b0";
+}
+
+.cpik-insurance-alborz::before {
+    content: "\e0b1";
+}
+
+.cpik-insurance-dana::before {
+    content: "\e0b2";
+}
+
+.cpik-insurance-kowsar::before {
+    content: "\e0b3";
+}
+
+.cpik-insurance-parsian::before {
+    content: "\e0b4";
+}
+
+.cpik-insurance-pasargad::before {
+    content: "\e0b5";
+}
+
+.cpik-metals-meschi::before {
+    content: "\e0b6";
+}
+
+.cpik-metals-noghresea::before {
+    content: "\e0b7";
+}
+
+.cpik-metals-talasea::before {
+    content: "\e0b8";
+}
+
+.cpik-metals-wallgold::before {
+    content: "\e0b9";
+}
+
+.cpik-platform-namasha::before {
+    content: "\e0ba";
+}
+
+.cpik-socialmedia-eitaa::before {
+    content: "\e0bb";
+}
+
+.cpik-socialmedia-gap::before {
+    content: "\e0bc";
+}
+
+.cpik-socialmedia-igap::before {
+    content: "\e0bd";
+}
+
+.cpik-socialmedia-splus::before {
+    content: "\e0be";
+}
+
+.cpik-socialmedia-wisgoon::before {
+    content: "\e0bf";
+}
+
+.cpik-finance-payping::before {
+    content: "\e0c0";
+}
+
+.cpik-finance-paystar::before {
+    content: "\e0c1";
+}
+
+.cpik-transport-dekapost::before {
+    content: "\e0c2";
+}
+
+.cpik-appstore-anardoni::before {
+    content: "\e0c3";
+}
+
+.cpik-appstore-iapps::before {
+    content: "\e0c4";
+}
+
+.cpik-appstore-myket::before {
+    content: "\e0c5";
+}
+
+.cpik-appstore-sibapp::before {
+    content: "\e0c6";
+}
+
+.cpik-appstore-sibche::before {
+    content: "\e0c7";
+}
+
+.cpik-appstore-sibirani::before {
+    content: "\e0c8";
+}
+
+.cpik-gov-adliran::before {
+    content: "\e0c9";
+}
+
+.cpik-gov-barghman::before {
+    content: "\e0ca";
+}
+
+.cpik-gov-dolatman::before {
+    content: "\e0cb";
+}
+
+.cpik-gov-gazman::before {
+    content: "\e0cc";
+}
+
+.cpik-gov-ihio::before {
+    content: "\e0cd";
+}
+
+.cpik-gov-mytax::before {
+    content: "\e0ce";
+}
+
+.cpik-gov-police-man::before {
+    content: "\e0cf";
+}
+
+.cpik-gov-tamin::before {
+    content: "\e0d0";
+}
+
+.cpik-telecom-pishgaman::before {
+    content: "\e0d1";
+}
+
+.cpik-telecom-sabanet::before {
+    content: "\e0d2";
+}
+
+.cpik-telecom-tci::before {
+    content: "\e0d3";
 }
 
 .cpik-symbol-faravahar::before {
